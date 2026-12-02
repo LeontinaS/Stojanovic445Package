@@ -1,0 +1,25 @@
+---
+title: "Flagstaff Weather Analysis"
+author: "Leontina Stojanovic"
+date: "11-30-2026"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+```{r}
+#load Stojanovic445Package and ggplot2
+library(Stojanovic445Package)
+library(ggplot2)
+#create a line graph using FLagstaff_Weather
+#show daily maximum temperature over period of time
+#add x-axis title to be DATE, y-axis to be TMAX
+ggplot(Flagstaff_Weather, aes(x=DATE, y=TMAX))+
+  geom_line() + labs(
+    title = "Daily maximum temperature in Flagstaff",
+    x = "Date",
+    y = "Maximum temperature")
+
+```
