@@ -1,17 +1,17 @@
 Package: Stojanovic445Package
 Type: Package
-Title: What the Package Does (Title Case)
+Title: Flagstaff Airport weather data
 Version: 0.1.0
 Authors@R: c(
     person(
-      "Jane", "Doe",
-      email = "jane@example.com",
+      "Leontina", "Stojanovic",
+      email = "ls2834@nau.edu",
       role = c("aut", "cre")
     )
   )
-Description: More about what it does (maybe more than one line).
-    Continuation lines should be indented.
-License: What license is it under?
+Description: Provides daily informations about weather data from Flagstaff
+    Pulliam Airport in period 2015-2019.
+License: MIT + file LICENSE
 Encoding: UTF-8
 LazyData: true
 Depends: 
